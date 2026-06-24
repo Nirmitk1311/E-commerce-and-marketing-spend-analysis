@@ -1,0 +1,30 @@
+--- Total sales & profit overview ---
+ total_sales  total_profit  profit_margin_pct
+  2297200.86     286397.02              12.47
+
+--- Sales & profit by region ---
+ Region  total_sales  total_profit  profit_margin_pct
+   West    725457.82     108418.45              14.94
+   East    678781.24      91522.78              13.48
+Central    501239.89      39706.36               7.92
+  South    391721.91      46749.43              11.93
+
+--- Sales & profit by category ---
+       Category  total_sales  total_profit  profit_margin_pct
+     Technology    836154.03     145454.95              17.40
+      Furniture    741999.80      18451.27               2.49
+Office Supplies    719047.03     122490.80              17.04
+
+--- Profit margin by discount band ---
+discount_band  num_orders  total_sales  total_profit  profit_margin_pct
+  No Discount        4798   1087908.47     320987.60              29.51
+        1-20%        3803    846522.24     100785.47              11.91
+       21-40%         460    234137.90     -35817.47             -15.30
+         40%+         933    128632.25     -99558.59             -77.40
+
+--- Top 5 sub-categories losing money ---
+SubCategory  total_sales  total_profit
+     Tables    206965.53     -17725.48
+  Bookcases    114880.00      -3472.56
+   Supplies     46673.54      -1189.10
+

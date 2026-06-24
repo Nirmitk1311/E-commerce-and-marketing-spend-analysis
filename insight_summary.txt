@@ -1,0 +1,19 @@
+
+KEY INSIGHT (auto-generated — verify and use in your README):
+
+West generates the highest total sales ($725,458) with a
+14.94% profit margin.
+
+Orders in the '40%+' discount band have the lowest profit margin at
+-77.4%, despite generating $128,632 in sales —
+indicating discounting is eroding margin faster than it's driving incremental revenue.
+
+'Furniture' has the weakest profit margin among categories at 2.49%.
+
+RFM Segmentation: 'Champions' customers make up 204 of 793 total customers but
+contribute 43.7% of total revenue — a small, high-value segment worth prioritising
+for retention and loyalty programs over broad discounting.
+
+RECOMMENDATION: Reduce blanket discounting above 20%, especially in low-margin categories, and
+reallocate retention budget toward personalised offers for 'Champions' and 'Loyal Customers' segments
+rather than broad markdowns that erode margin without proportionally growing revenue.
